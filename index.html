@@ -29,32 +29,6 @@
   nav ul a:hover { color: var(--green); text-shadow: 0 0 10px var(--green); }
   .nav-status { font-family: 'Share Tech Mono', monospace; font-size: 0.7rem; color: var(--green); display: flex; align-items: center; gap: 0.5rem; }
   .status-dot { width: 7px; height: 7px; background: var(--green); border-radius: 50%; animation: pulse 2s infinite; }
-  /* HERO */
-  #hero { min-height: 100vh; display: flex; align-items: center; position: relative; padding: 6rem 3rem 3rem; overflow: hidden; }
-  .hero-grid-bg { position: absolute; inset: 0; background: radial-gradient(ellipse 80% 60% at 60% 50%, rgba(0,255,106,0.06) 0%, transparent 70%); pointer-events: none; }
-  .hero-content { position: relative; z-index: 2; max-width: 700px; }
-  .hero-tag { font-family: 'Share Tech Mono', monospace; font-size: 0.75rem; color: var(--cyan); letter-spacing: 4px; text-transform: uppercase; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.75rem; }
-  .hero-tag::before { content: '//'; color: var(--text-dim); }
-  h1 { font-family: 'Orbitron', monospace; font-size: clamp(2.5rem, 6vw, 5rem); font-weight: 900; line-height: 1.05; color: #fff; text-transform: uppercase; }
-  h1 .accent { color: var(--green); text-shadow: 0 0 30px var(--green); display: inline-block; }
-  h1 .accent:hover { animation: glitch 0.35s steps(2) infinite; }
-  .hero-subtitle { font-family: 'Share Tech Mono', monospace; font-size: 0.92rem; color: var(--text-dim); margin-top: 1.5rem; line-height: 1.9; max-width: 540px; }
-  .hero-subtitle span { color: var(--green); }
-  .hero-cta { margin-top: 2.5rem; display: flex; gap: 1rem; flex-wrap: wrap; }
-  .btn { font-family: 'Share Tech Mono', monospace; font-size: 0.78rem; letter-spacing: 2px; text-transform: uppercase; padding: 0.75rem 1.75rem; border: 1px solid var(--green); color: var(--green); text-decoration: none; background: transparent; cursor: none; position: relative; overflow: hidden; transition: color 0.3s; clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%); }
-  .btn::before { content: ''; position: absolute; inset: 0; background: var(--green); transform: translateX(-100%); transition: transform 0.3s ease; z-index: -1; }
-  .btn:hover { color: var(--bg); }
-  .btn:hover::before { transform: translateX(0); }
-  .btn-ghost { border-color: var(--text-dim); color: var(--text-dim); }
-  .btn-ghost::before { background: var(--text-dim); }
-  .hero-visual { position: absolute; right: 3rem; top: 50%; transform: translateY(-50%); width: 380px; height: 380px; z-index: 1; }
-  .hex-ring { position: absolute; border: 1px solid rgba(0,255,106,0.15); border-radius: 50%; top: 50%; left: 50%; transform: translate(-50%,-50%); animation: rotate 20s linear infinite; }
-  .hex-ring:nth-child(1) { width: 180px; height: 180px; border-color: rgba(0,255,106,0.28); }
-  .hex-ring:nth-child(2) { width: 280px; height: 280px; animation-direction: reverse; animation-duration: 32s; }
-  .hex-ring:nth-child(3) { width: 380px; height: 380px; animation-duration: 45s; }
-  .hex-center { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); text-align: center; }
-  .hex-icon { font-size: 3.5rem; color: var(--green); text-shadow: 0 0 30px var(--green), 0 0 60px var(--green); animation: flicker 4s infinite; }
-  .hex-label { font-family: 'Share Tech Mono', monospace; font-size: 0.6rem; color: var(--text-dim); letter-spacing: 3px; margin-top: 0.5rem; }
   /* SECTIONS */
   section { position: relative; z-index: 2; padding: 5rem 3rem; }
   .section-header { margin-bottom: 3rem; display: flex; align-items: center; gap: 1rem; }
@@ -186,8 +160,7 @@
 <div class="cursor-ring" id="cursor-ring"></div>
 
 <nav>
-  <a href="#hero" class="nav-logo">SK<span>_</span>SEC</a>
-  <ul>
+    <ul>
     <li><a href="#about">About</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#experience">Experience</a></li>
